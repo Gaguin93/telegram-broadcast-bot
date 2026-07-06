@@ -53,3 +53,8 @@ server-callback від LiqPay (з перевіркою підпису `signature
 Для інтеграції: генеруйте `data`/`signature` за
 [документацією LiqPay](https://www.liqpay.ua/documentation/api) і викликайте
 `database.set_paid(user_id, days)` у callback-обробнику оплати.
+
+## 💼 Кейс
+Розроблено для онлайн-школи для продажу доступу до уроків.
+**Результат:** автоматична система підписки, захист контенту, розсилка в 1 клік.
+🤖 Спробуйте демо: @gaguin_content_bot
